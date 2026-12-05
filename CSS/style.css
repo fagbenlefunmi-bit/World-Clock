@@ -4,4 +4,51 @@ body{
 h1{
     text-align: center;
     text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 36px;
+}
+h2{
+    margin: 0;
+    font-size: 28px;
+}
+.container{
+    max-width: 700px;
+    margin: 60px auto;
+    background: white;
+    padding: 60px;
+    box-shadow: rgba(100, 100, 111, 0.2)0px 7px 29px 0px;
+    border-radius: 11px;
+}
+select{
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+    padding: 11px;
+}
+.city{
+    display: flex;
+    margin: 20px 0;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.2);
+}
+.city:last-child{
+    border: none;
+}
+.date{
+    opacity: 0.7;
+}
+.time{
+    font-size: 46px;
+    font-weight: bold;
+}
+.time small{
+    font-size: 28px;
+    vertical-align: middle;
+    line-height: 36px;
+}
+footer{
+    text-align: center;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.5);
 }
