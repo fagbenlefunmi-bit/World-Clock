@@ -36,7 +36,10 @@ format("h:mm:ss [<small>]A[</small>]");
 
 function updateCity(event) {
   let cityTimeZone = event.target.value;
-  cityName = cityTimeZone.replace("_", "").split("/")[1];
+  if (cityTimeZone === "current") {
+    cityTimeZone = moment.tz.guess();
+  }
+  let cityName = cityTimeZone.replace("_", "").split("/")[1];
   let cityTime = moment().tz(cityTimeZone);
   let citiesElement = document.querySelector("#cities");
   citiesElement.innerHTML =`
